@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+}
+
+.converter-card {
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(20px);
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+
+    color: white;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    font-size: 16px;
+}
+
+.select-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    flex: 1;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+#convertBtn {
+    background: #2563eb;
+    color: white;
+}
+
+#convertBtn:disabled {
+    background: #64748b;
+    cursor: not-allowed;
+}
+
+#resetBtn {
+    background: #ef4444;
+    color: white;
+}
+
+.result {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .select-group {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .converter-card {
+        padding: 25px;
+    }
+}
